@@ -3,5 +3,6 @@
 `Fiji[.app]/macros/RunAtStartup.ijm`
 
 ```
-run("Macro Name");
+macro_name = "Macro Name"
+run(macro_name);
 ```
