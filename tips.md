@@ -1,6 +1,7 @@
-# My startup settings
+# Startup settings
+
+`Fiji[.app]/macros/RunAtStartup.ijm`
 
 ```
-run("Record...");
-run(" Channels Bar");
+run("Macro Name");
 ```
